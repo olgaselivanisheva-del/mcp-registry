@@ -1,0 +1,15 @@
+name: scopefind
+type: remote
+meta:
+  category: search
+  tags:
+    - search
+    - home-services
+    - remote
+about:
+  title: Scopefind
+  description: Compare US home service and interior rendering offers by scope, location and published price.
+  icon: https://github.com/olgaselivanisheva-del.png
+remote:
+  transport_type: streamable-http
+  url: https://scopefind-pilot.up.railway.app/mcp
